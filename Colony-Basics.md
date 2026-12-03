@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerocolonies/colony-basics/>
+
 # Colony basics
 
 Everything about the colony itself: founding one, what it claims, who may touch it, who lives in

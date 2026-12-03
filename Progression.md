@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerocolonies/progression/>
+
 # Progression
 
 A colony grows through five stages. This page says exactly what moves it from one to the next, what

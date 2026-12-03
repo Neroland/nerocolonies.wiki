@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerocolonies/jobs-and-research/>
+
 # Jobs and research
 
 What a colony does all day, and how it gets better at it.

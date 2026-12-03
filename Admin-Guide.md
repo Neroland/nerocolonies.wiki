@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerocolonies/admin-guide/>
+
 # Admin guide
 
 Running NeroColonies on a server: the levers, the failure modes, and where to look when something

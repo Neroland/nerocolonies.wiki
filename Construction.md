@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerocolonies/construction/>
+
 # Autonomous construction
 
 A colony builds itself. You place a beacon, two founders arrive with it, you supply the four Starter

@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerocolonies/neroquests-integration/>
+
 # NeroQuests integration
 
 NeroColonies ships a **quest chapter** for NeroQuests, Neroland's quest-book mod. The chapter is a set

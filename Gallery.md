@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerocolonies/gallery/>
+
 # The gallery
 
 `/nerocolonies gallery` builds a showcase: every building a colony can put up and one Neran of every

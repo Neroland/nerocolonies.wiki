@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerocolonies/telemetry/>
+
 # Telemetry
 
 NeroColonies can report **its own crashes** to the developer, so bugs get fixed without anybody

@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerocolonies/roles-and-defence/>
+
 # Roles and defence
 
 Who may do what in a colony, how to change that, what marking somebody as an Enemy does, and what

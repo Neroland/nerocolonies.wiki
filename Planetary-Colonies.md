@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerocolonies/planetary-colonies/>
+
 # Planetary colonies
 
 What changes when a colony is founded on another world.

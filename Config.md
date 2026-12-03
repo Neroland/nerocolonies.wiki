@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerocolonies/config/>
+
 # Configuration
 
 Every NeroColonies setting, in `config/nerocolonies.properties`. The file is written on first launch
